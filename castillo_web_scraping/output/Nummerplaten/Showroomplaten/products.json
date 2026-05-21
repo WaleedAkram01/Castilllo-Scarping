@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Showroomplaat Wit",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/showroomplaten_overzicht-300x300.png",
+    "product_url": "https://castillo-valere.com/product/showroomplaat-wit/",
+    "local_image": "Nummerplaten\\Showroomplaten\\images\\Showroomplaat Wit.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1567&view=m",
+    "background_dimensions": null,
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "624.0px",
+      "height": "133.2px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Showroomplaat Zwart",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/showroomplaten_overzicht-300x300.png",
+    "product_url": "https://castillo-valere.com/product/showroomplaat-zwart/",
+    "local_image": "Nummerplaten\\Showroomplaten\\images\\Showroomplaat Zwart.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1568&view=m",
+    "background_dimensions": null,
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "624.0px",
+      "height": "133.2px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

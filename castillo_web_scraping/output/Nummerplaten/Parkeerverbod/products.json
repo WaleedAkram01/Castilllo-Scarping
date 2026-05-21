@@ -1,0 +1,125 @@
+[
+  {
+    "title": "Nummerplaat klein leeg – A4",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/07/Screenshot-2025-07-03-152312-300x300.png",
+    "product_url": "https://castillo-valere.com/product/nummerplaat-klein-leeg/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Nummerplaat klein leeg – A4.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2697&view=m",
+    "background_dimensions": {
+      "width": 600.875,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "445.74px",
+      "height": "117.99px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Nummerplaat klein met B – A4",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/07/Screenshot-2025-07-03-152325-300x300.png",
+    "product_url": "https://castillo-valere.com/product/nummerplaat-klein-met-b/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Nummerplaat klein met B – A4.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2700&view=m",
+    "background_dimensions": {
+      "width": 600.875,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "445.74px",
+      "height": "117.99px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Nummerplaat zonder B",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/07/Screenshot-2025-07-01-162606-300x300.png",
+    "product_url": "https://castillo-valere.com/product/nummerplaat-zonder-b/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Nummerplaat zonder B.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2693&view=m",
+    "background_dimensions": {
+      "width": 600.875,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "445.74px",
+      "height": "117.99px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Nummerplaat_B – 200×50",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/07/Screenshot-2025-07-03-152325-300x300.png",
+    "product_url": "https://castillo-valere.com/product/nummerplaat_b-200x50/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Nummerplaat_B – 200×50.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2720&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 272.693
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "491.339px",
+      "height": "122.835px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Nummerplaat_leeg 200×50",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/07/Screenshot-2025-07-03-152312-300x300.png",
+    "product_url": "https://castillo-valere.com/product/nummerplaat_leeg_200x50_/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Nummerplaat_leeg 200×50.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2718&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 272.693
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "491.339px",
+      "height": "122.835px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Parkeerverbod",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/05/Screenshot-2025-05-27-161902-300x300.png",
+    "product_url": "https://castillo-valere.com/product/parkeerverbod/",
+    "local_image": "Nummerplaten\\Parkeerverbod\\images\\Parkeerverbod.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2673&view=m",
+    "background_dimensions": null,
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "317.818px",
+      "height": "437.0px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Thermo Ovaal 80mm x 60mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/woocommerce-placeholder-300x300.png",
+    "product_url": "https://castillo-valere.com/product/thermo-ovaal-80mm-x-60mm/",
+    "local_image": "SignDesign Thermo\\Keramiek\\images\\Thermo Ovaal 80mm x 60mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2174&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "132.424px",
+      "height": "102.997px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Thermo Ovaal 100mm x 80mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/12/Thermo-Ovaal-100mm-x-80mm-H-1-300x300.png",
+    "product_url": "https://castillo-valere.com/product/thermo-ovaal-100mm-x-80mm/",
+    "local_image": "SignDesign Thermo\\Keramiek\\images\\Thermo Ovaal 100mm x 80mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2164&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "161.852px",
+      "height": "132.424px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Thermo Ovaal 120mm x 90mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/12/Thermo-Ovaal-120mm-x-90mm-H-300x300.png",
+    "product_url": "https://castillo-valere.com/product/thermo-ovaal-120mm-x-90mm/",
+    "local_image": "SignDesign Thermo\\Keramiek\\images\\Thermo Ovaal 120mm x 90mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2154&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "191.279px",
+      "height": "147.138px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Thermo Ovaal 150mm x 100mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2023/03/Thermo-Ovaal-150mm-x-100mm-V-300x300.png",
+    "product_url": "https://castillo-valere.com/product/thermo-ovaal-150mm-x-100mm/",
+    "local_image": "SignDesign Thermo\\Keramiek\\images\\Thermo Ovaal 150mm x 100mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2266&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "235.421px",
+      "height": "161.852px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

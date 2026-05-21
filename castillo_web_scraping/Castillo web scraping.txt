@@ -1,0 +1,93 @@
+automotive belgum
+automotive france
+diy
+funeral
+
+published: checkbox
+
+
+remove bg in editor
+
+mathias
+Castillo12345?
+
+{
+    "Nummerplaten": [
+        "Parkeerverbod",
+        "REFLECTO",
+        "Showroomplaten"
+    ],
+    "SignDesign I": [
+        "Vinyl",
+        "HD-Film",
+        "Linten",
+        "Sleutelhangers"
+    ],
+    "SignDesign II": [
+        "Metal Series",
+        "Acryl 2mm",
+        "Acryl 3mm",
+        "Doming",
+        "Huisnummers"
+    ],
+    "SignDesign Thermo": [
+        "Aluminium plaatjes Thermo",
+        "Cristal Thermo",
+        "Fotokaders Thermo",
+        "Inters Thermo",
+        "Sleutelhangers Thermo",
+        "Bord met steel",
+        "Keramiek",
+        "Diversen Thermo",
+        "Hubo"
+    ],
+    "Plaatkaders": []
+}
+
+[
+    [
+        "Nummerplaten",
+        [
+            "https://castillo-valere.com/product-categorie/nummerplaten/parkeerverbod",
+            "https://castillo-valere.com/product-categorie/nummerplaten/reflecto",
+            "https://castillo-valere.com/product-categorie/nummerplaten/showroomplaten"
+        ]
+    ],
+    [
+        "SignDesign I",
+        [
+            "https://castillo-valere.com/product-categorie/signdesign-i/vinyl",
+            "https://castillo-valere.com/product-categorie/signdesign-i/hd-film",
+            "https://castillo-valere.com/product-categorie/signdesign-i/linten",
+            "https://castillo-valere.com/product-categorie/signdesign-i/sleutelhangers"
+        ]
+    ],
+    [
+        "SignDesign II",
+        [
+            "https://castillo-valere.com/product-categorie/signdesign-ii/metal-series",
+            "https://castillo-valere.com/product-categorie/signdesign-ii/acryl-2mm",
+            "https://castillo-valere.com/product-categorie/signdesign-ii/acryl-3mm",
+            "https://castillo-valere.com/product-categorie/signdesign-ii/doming",
+            "https://castillo-valere.com/product-categorie/signdesign-ii/huisnummers"
+        ]
+    ],
+    [
+        "SignDesign Thermo",
+        [
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/aluminium-plaatjes-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/cristal-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/fotokaders-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/inters-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/sleutelhangers-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/bord-met-steel",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/keramiek",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/diversen-thermo",
+            "https://castillo-valere.com/product-categorie/signdesign-thermo/hubo"
+        ]
+    ],
+    [
+        "Plaatkaders",
+        []
+    ]
+]

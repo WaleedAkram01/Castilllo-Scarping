@@ -1,0 +1,38 @@
+[
+  {
+    "title": "fotohouder_laser",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2025/08/fotokadertest-01-300x300.png",
+    "product_url": "https://castillo-valere.com/product/fotohouder_laser/",
+    "local_image": "Nummerplaten\\Reflecto\\images\\fotohouder_laser.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2722&view=m",
+    "background_dimensions": null,
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "624.0px",
+      "height": "374.4px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Reflecto 520mm x 110mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/01/autoplaat-520x110-eu-300x300.png",
+    "product_url": "https://castillo-valere.com/product/reflecto-520mm-x-110mm/",
+    "local_image": "Nummerplaten\\Reflecto\\images\\Reflecto 520mm x 110mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=770&view=m",
+    "background_dimensions": null,
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "624.0px",
+      "height": "132.0px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "title": "HD 200mm x 297mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/woocommerce-placeholder-300x300.png",
+    "product_url": "https://castillo-valere.com/product/hd-200mm-x-297mm/",
+    "local_image": "SignDesign II\\Metal Series\\images\\HD 200mm x 297mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1784&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 429.921
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "616.22px",
+      "height": "417.638px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "120mm x 90mm SC",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-120mm-x-90mm-300x300.png",
+    "product_url": "https://castillo-valere.com/product/120mm-x-90mm-sc/",
+    "local_image": "SignDesign II\\Metal Series\\images\\120mm x 90mm SC.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1450&view=m",
+    "background_dimensions": {
+      "width": 615.962,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "516.076px",
+      "height": "391.219px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "285mm x 200mm SC",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-120mm-x-90mm-300x300.png",
+    "product_url": "https://castillo-valere.com/product/285mm-x-200mm-sc/",
+    "local_image": "SignDesign II\\Metal Series\\images\\285mm x 200mm SC.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1691&view=m",
+    "background_dimensions": {
+      "width": 618.043,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "601.395px",
+      "height": "424.514px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "80mm x 60mm SC (kopie)",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-80mm-x-60mm-300x300.png",
+    "product_url": "https://castillo-valere.com/product/80mm-x-60mm-sc-kopie/",
+    "local_image": "SignDesign II\\Metal Series\\images\\80mm x 60mm SC (kopie).png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1452&view=m",
+    "background_dimensions": {
+      "width": 310.034,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "248.027px",
+      "height": "188.973px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "HD 285mm x 200mm SC",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Vinyl-150mm-x-100mm-300x300.png",
+    "product_url": "https://castillo-valere.com/product/hd-285mm-x-200mm-sc/",
+    "local_image": "SignDesign II\\Metal Series\\images\\HD 285mm x 200mm SC.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1570&view=m",
+    "background_dimensions": {
+      "width": 618.043,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "601.395px",
+      "height": "424.514px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Metal Gold 300mm x 200mm RC",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/woocommerce-placeholder-300x300.png",
+    "product_url": "https://castillo-valere.com/product/metal-gold-300mm-x-200mm-rc/",
+    "local_image": "SignDesign II\\Metal Series\\images\\Metal Gold 300mm x 200mm RC.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1062&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 408.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "561.26px",
+      "height": "377.953px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

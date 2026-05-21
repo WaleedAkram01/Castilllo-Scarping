@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Lint 500mm x 75mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
+    "product_url": "https://castillo-valere.com/product/lint-500mm-x-100mm/",
+    "local_image": "SignDesign I\\Linten\\images\\Lint 500mm x 75mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1050&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 93.6
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "499.2px",
+      "height": "81.12px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Lint 700mm x 75mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
+    "product_url": "https://castillo-valere.com/product/lint-700mm-x-75mm/",
+    "local_image": "SignDesign I\\Linten\\images\\Lint 700mm x 75mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1046&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 66.857
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "534.857px",
+      "height": "57.943px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Lint 900mm x 75mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
+    "product_url": "https://castillo-valere.com/product/lint-900mm-x-75mm/",
+    "local_image": "SignDesign I\\Linten\\images\\Lint 900mm x 75mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1041&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 52.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "554.667px",
+      "height": "45.067px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Lint 700mm x 100mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
+    "product_url": "https://castillo-valere.com/product/lint-700mm-x-100mm/",
+    "local_image": "SignDesign I\\Linten\\images\\Lint 700mm x 100mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=1051&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 89.143
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "534.857px",
+      "height": "80.229px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Lint 900mm x 100mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
+    "product_url": "https://castillo-valere.com/product/lint-900mm-x-100mm/",
+    "local_image": "SignDesign I\\Linten\\images\\Lint 900mm x 100mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=946&view=m",
+    "background_dimensions": {
+      "width": 624.0,
+      "height": 69.333
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "554.667px",
+      "height": "62.4px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]

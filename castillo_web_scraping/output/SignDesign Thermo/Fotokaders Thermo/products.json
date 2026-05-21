@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Fotokader 203mm x 203mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2024/05/fotokader203x203-300x300.png",
+    "product_url": "https://castillo-valere.com/product/fotokader-203mm-x-203mm/",
+    "local_image": "SignDesign Thermo\\Fotokaders Thermo\\images\\Fotokader 203mm x 203mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2470&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "304.576px",
+      "height": "304.576px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Fotokader hout 254mm x 203mm",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2024/04/fotokader254x203-V-300x300.png",
+    "product_url": "https://castillo-valere.com/product/fotokader-hout-254mm-x-203mm/",
+    "local_image": "SignDesign Thermo\\Fotokaders Thermo\\images\\Fotokader hout 254mm x 203mm.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2449&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "304.87px",
+      "height": "382.559px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  },
+  {
+    "title": "Fotokader hout 254mm x 203mm uitgesneden",
+    "image_url": "https://castillo-valere.com/wp-content/uploads/2024/04/fotokader-uitgesneden-300x300.png",
+    "product_url": "https://castillo-valere.com/product/fotokader-hout-254mm-x-203mm-uitgesneden/",
+    "local_image": "SignDesign Thermo\\Fotokaders Thermo\\images\\Fotokader hout 254mm x 203mm uitgesneden.png",
+    "start_design_url": "https://castillo-valere.com/create-your-own/?product_id=2444&view=m",
+    "background_dimensions": {
+      "width": 308.99,
+      "height": 437.0
+    },
+    "canvas_dimensions": {
+      "position": "absolute",
+      "width": "304.87px",
+      "height": "382.559px",
+      "left": "0px",
+      "top": "0px",
+      "touch-action": "none",
+      "user-select": "none",
+      "cursor": "default"
+    }
+  }
+]
