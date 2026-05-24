@@ -1,6 +1,8 @@
 [
   {
     "title": "Lint 500mm x 75mm",
+    "category": "SignDesign I",
+    "subcategory": "Linten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
     "product_url": "https://castillo-valere.com/product/lint-500mm-x-100mm/",
     "local_image": "SignDesign I\\Linten\\images\\Lint 500mm x 75mm.png",
@@ -22,6 +24,8 @@
   },
   {
     "title": "Lint 700mm x 75mm",
+    "category": "SignDesign I",
+    "subcategory": "Linten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
     "product_url": "https://castillo-valere.com/product/lint-700mm-x-75mm/",
     "local_image": "SignDesign I\\Linten\\images\\Lint 700mm x 75mm.png",
@@ -43,6 +47,8 @@
   },
   {
     "title": "Lint 900mm x 75mm",
+    "category": "SignDesign I",
+    "subcategory": "Linten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
     "product_url": "https://castillo-valere.com/product/lint-900mm-x-75mm/",
     "local_image": "SignDesign I\\Linten\\images\\Lint 900mm x 75mm.png",
@@ -64,6 +70,8 @@
   },
   {
     "title": "Lint 700mm x 100mm",
+    "category": "SignDesign I",
+    "subcategory": "Linten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
     "product_url": "https://castillo-valere.com/product/lint-700mm-x-100mm/",
     "local_image": "SignDesign I\\Linten\\images\\Lint 700mm x 100mm.png",
@@ -85,6 +93,8 @@
   },
   {
     "title": "Lint 900mm x 100mm",
+    "category": "SignDesign I",
+    "subcategory": "Linten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Lint-300x300.png",
     "product_url": "https://castillo-valere.com/product/lint-900mm-x-100mm/",
     "local_image": "SignDesign I\\Linten\\images\\Lint 900mm x 100mm.png",

@@ -1,6 +1,8 @@
 [
   {
     "title": "HD 200mm x 297mm",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/woocommerce-placeholder-300x300.png",
     "product_url": "https://castillo-valere.com/product/hd-200mm-x-297mm/",
     "local_image": "SignDesign II\\Metal Series\\images\\HD 200mm x 297mm.png",
@@ -22,6 +24,8 @@
   },
   {
     "title": "120mm x 90mm SC",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-120mm-x-90mm-300x300.png",
     "product_url": "https://castillo-valere.com/product/120mm-x-90mm-sc/",
     "local_image": "SignDesign II\\Metal Series\\images\\120mm x 90mm SC.png",
@@ -43,6 +47,8 @@
   },
   {
     "title": "285mm x 200mm SC",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-120mm-x-90mm-300x300.png",
     "product_url": "https://castillo-valere.com/product/285mm-x-200mm-sc/",
     "local_image": "SignDesign II\\Metal Series\\images\\285mm x 200mm SC.png",
@@ -64,6 +70,8 @@
   },
   {
     "title": "80mm x 60mm SC (kopie)",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/A6-80mm-x-60mm-300x300.png",
     "product_url": "https://castillo-valere.com/product/80mm-x-60mm-sc-kopie/",
     "local_image": "SignDesign II\\Metal Series\\images\\80mm x 60mm SC (kopie).png",
@@ -85,6 +93,8 @@
   },
   {
     "title": "HD 285mm x 200mm SC",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/02/Vinyl-150mm-x-100mm-300x300.png",
     "product_url": "https://castillo-valere.com/product/hd-285mm-x-200mm-sc/",
     "local_image": "SignDesign II\\Metal Series\\images\\HD 285mm x 200mm SC.png",
@@ -106,6 +116,8 @@
   },
   {
     "title": "Metal Gold 300mm x 200mm RC",
+    "category": "SignDesign II",
+    "subcategory": "Metal Series",
     "image_url": "https://castillo-valere.com/wp-content/uploads/woocommerce-placeholder-300x300.png",
     "product_url": "https://castillo-valere.com/product/metal-gold-300mm-x-200mm-rc/",
     "local_image": "SignDesign II\\Metal Series\\images\\Metal Gold 300mm x 200mm RC.png",

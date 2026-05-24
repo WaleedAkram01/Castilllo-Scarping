@@ -1,6 +1,8 @@
 [
   {
     "title": "Thermo Inter klein RC (114×22)",
+    "category": "SignDesign Thermo",
+    "subcategory": "Inters Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2023/03/Thermo-Inter-Klein-Ronde-hoeken-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-inter-klein-ronde-hoeken/",
     "local_image": "SignDesign Thermo\\Inters Thermo\\images\\Thermo Inter klein RC (114×22).png",
@@ -22,6 +24,8 @@
   },
   {
     "title": "Thermo Inter klein SC (114×22)",
+    "category": "SignDesign Thermo",
+    "subcategory": "Inters Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2023/03/Thermo-Inter-Klein-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-inter-klein-rechte-hoeken/",
     "local_image": "SignDesign Thermo\\Inters Thermo\\images\\Thermo Inter klein SC (114×22).png",
@@ -43,6 +47,8 @@
   },
   {
     "title": "Thermo Inter groot RC (144×22)",
+    "category": "SignDesign Thermo",
+    "subcategory": "Inters Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/12/Thermo-Inter-groot-RC-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-inter-groot-rc/",
     "local_image": "SignDesign Thermo\\Inters Thermo\\images\\Thermo Inter groot RC (144×22).png",
@@ -64,6 +70,8 @@
   },
   {
     "title": "Thermo Inter groot SC (144×22)",
+    "category": "SignDesign Thermo",
+    "subcategory": "Inters Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/12/Thermo-Inter-groot-SC-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-inter-groot-sc/",
     "local_image": "SignDesign Thermo\\Inters Thermo\\images\\Thermo Inter groot SC (144×22).png",
@@ -85,6 +93,8 @@
   },
   {
     "title": "Thermo Inter Double (145×40)",
+    "category": "SignDesign Thermo",
+    "subcategory": "Inters Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/12/Inter-double-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-145mm-x-40mm/",
     "local_image": "SignDesign Thermo\\Inters Thermo\\images\\Thermo Inter Double (145×40).png",

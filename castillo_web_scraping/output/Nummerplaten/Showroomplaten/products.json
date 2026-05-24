@@ -1,6 +1,8 @@
 [
   {
     "title": "Showroomplaat Wit",
+    "category": "Nummerplaten",
+    "subcategory": "Showroomplaten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/showroomplaten_overzicht-300x300.png",
     "product_url": "https://castillo-valere.com/product/showroomplaat-wit/",
     "local_image": "Nummerplaten\\Showroomplaten\\images\\Showroomplaat Wit.png",
@@ -19,6 +21,8 @@
   },
   {
     "title": "Showroomplaat Zwart",
+    "category": "Nummerplaten",
+    "subcategory": "Showroomplaten",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/04/showroomplaten_overzicht-300x300.png",
     "product_url": "https://castillo-valere.com/product/showroomplaat-zwart/",
     "local_image": "Nummerplaten\\Showroomplaten\\images\\Showroomplaat Zwart.png",

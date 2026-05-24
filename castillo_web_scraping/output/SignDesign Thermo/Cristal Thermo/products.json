@@ -1,6 +1,8 @@
 [
   {
     "title": "Thermo Hart cristal",
+    "category": "SignDesign Thermo",
+    "subcategory": "Cristal Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/11/Thermo-hart-cristal-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-hart-cristal/",
     "local_image": "SignDesign Thermo\\Cristal Thermo\\images\\Thermo Hart cristal.png",
@@ -22,6 +24,8 @@
   },
   {
     "title": "Thermo Rechthoek cristal",
+    "category": "SignDesign Thermo",
+    "subcategory": "Cristal Thermo",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/11/Thermo-Rechthoek-cristal-300x300.png",
     "product_url": "https://castillo-valere.com/product/thermo-rechthoek-cristal/",
     "local_image": "SignDesign Thermo\\Cristal Thermo\\images\\Thermo Rechthoek cristal.png",

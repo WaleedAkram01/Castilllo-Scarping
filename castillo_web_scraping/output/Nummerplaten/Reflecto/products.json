@@ -1,6 +1,8 @@
 [
   {
     "title": "fotohouder_laser",
+    "category": "Nummerplaten",
+    "subcategory": "Reflecto",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2025/08/fotokadertest-01-300x300.png",
     "product_url": "https://castillo-valere.com/product/fotohouder_laser/",
     "local_image": "Nummerplaten\\Reflecto\\images\\fotohouder_laser.png",
@@ -19,6 +21,8 @@
   },
   {
     "title": "Reflecto 520mm x 110mm",
+    "category": "Nummerplaten",
+    "subcategory": "Reflecto",
     "image_url": "https://castillo-valere.com/wp-content/uploads/2022/01/autoplaat-520x110-eu-300x300.png",
     "product_url": "https://castillo-valere.com/product/reflecto-520mm-x-110mm/",
     "local_image": "Nummerplaten\\Reflecto\\images\\Reflecto 520mm x 110mm.png",
